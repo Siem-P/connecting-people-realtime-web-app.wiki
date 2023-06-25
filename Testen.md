@@ -38,6 +38,9 @@ Vervolgens hebben we de volgende feedback gekregen deze sprint:
 - Score input formulier verplaatsen naar een andere view.
 - Teamnamen + Logo verplaatsen naar de speler lijsten aan de zijkant voor meer ruimte in het midden.
 
+![9470ACC7-1A75-4186-AB9F-F7ABA661F551](https://github.com/Siem-P/connecting-people-realtime-web-app/assets/64197688/fdfb420b-6c19-465c-9e0d-b38d3c2ce5f7)
+
+
 # Lighthouse
 <img src="https://github.com/Tristandemuijnck/connecting-people-realtime-web-app/assets/43402897/966fc203-bee5-46df-8df7-c67bcfc85553" width="600">
 
