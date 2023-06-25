@@ -915,7 +915,7 @@ io.on('connection', (socket) => {
 Bovenstaande code is alle benodigde server-side code voor socketIO binnen dit project. Nu rest ons alleen de client-side.
 
 We beginnen met een connectie met socketIO. Waarna we kunnen beginnen met aparte usecases voor socketIO binnen dit project.
-
+### ReconnectionAttempts parameter
 ```js
 const socket = io({
     reconnectionAttempts: 2,
